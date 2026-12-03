@@ -1,0 +1,8 @@
+{
+  "name": "learn-while-you-wait",
+  "description": "Shows a short, plain-language tech lesson related to each task while Claude works",
+  "version": "1.0.0",
+  "author": {
+    "name": "Your Name"
+  }
+}

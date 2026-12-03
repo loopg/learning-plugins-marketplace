@@ -1,0 +1,14 @@
+{
+  "name": "learning-plugins-marketplace",
+  "description": "Plugins that help engineers learn while Claude Code works",
+  "owner": {
+    "name": "Sahil Pandey"
+  },
+  "plugins": [
+    {
+      "name": "learn-while-you-wait",
+      "source": "./plugins/learn-while-you-wait",
+      "description": "Shows a short, plain-language tech lesson related to each task while Claude works"
+    }
+  ]
+}
