@@ -1,12 +1,9 @@
-# Learning Plugins Marketplace
+# Learn While You Wait
 
-## Install
+When you give Claude a coding task, this plugin makes Claude start with a short
+lesson about the main idea behind that task, in plain everyday language, and then
+do the work as usual. For example, if you ask it to fix a slow database query, you
+first get a few sentences on what a database index is and why it matters.
 
-```
-claude plugin marketplace add <your-github-username>/learning-plugins-marketplace
-claude plugin install learn-while-you-wait@learning-plugins-marketplace
-```
-
-## Plugins
-
-- **learn-while-you-wait**: when you give Claude Code a task, it first shows a short, plain-language lesson about the idea behind that task, then does the work.
+This plugin is a single instruction-only skill. It runs no scripts, connects to no
+servers, and does not collect or send any data.
